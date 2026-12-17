@@ -1,15 +1,19 @@
 # ジャージガールシティ
 
+**PCブラウザで遊べるHTMLゲームです。インストール不要。**
+
 青ジャージで商店街を駆け抜け、星灯りの遊園地へ。マウスひとつで23人のライバルに挑む、全8面・24戦のベルトスクロールアクションです。
 
-**PCブラウザ版・ダウンロード版は公開準備中です。**
+**[▶ 今すぐブラウザで遊ぶ](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)**　｜　**[紹介付き版（HTML）をダウンロード](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2-Guide.html)**　｜　[ゲーム単体（HTML）をダウンロード](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2.html)
 
-![ジャージガールシティのメインビジュアル](images/key-art.webp)
+ダウンロードしたHTMLファイルをブラウザで開くと、オフラインでも遊べます。
+
+[![ジャージガールシティのメインビジュアル](images/key-art.webp)](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)
 
 ## はじめて遊ぶとき
 
-- **ゲーム開始**　閉店後の商店街から、全8面を順番に進みます。
-- **トレーニング**　ジムでサンドバッグやドラムミットを相手に、連続攻撃やダッシュを練習できます。
+- **ブラウザで遊ぶ**　配信サービス raw.githack の確認画面が出たら、リンク先を確認して進んでください。タイトルの「ゲーム開始」で第1面が始まります。
+- **オフラインで遊ぶ**　どちらかのHTMLを1つ保存し、PCのブラウザで開きます。紹介付き版では、ステージやライバルの特徴を読んでから「ゲームをプレイ」で始められます。
 - **動作環境**　左右ボタンのあるマウスとPC用ブラウザを使用します。インストールは不要です。
 
 ## ワンツーから前蹴りへ
@@ -43,7 +47,7 @@
 
 ## 配布情報
 
-v0.4.2　公開準備中
+v0.4.2　[更新履歴](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
 
 Created by Mezon-R　© 2026 Mezon-R<br>
 [pixelcore](https://github.com/xikhar/pixelcore) © 2026 Shikhar（MIT License）／ 美咲フォント　門真 なむ
