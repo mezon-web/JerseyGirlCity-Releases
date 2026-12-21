@@ -4,9 +4,14 @@
 
 青ジャージで商店街を駆け抜け、星灯りの遊園地へ。マウスひとつで23人のライバルに挑む、全8面・24戦のベルトスクロールアクションです。
 
-**[▶ 今すぐブラウザで遊ぶ](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)**　｜　**[紹介付き版（HTML）をダウンロード](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2-Guide.html)**　｜　[ゲーム単体（HTML）をダウンロード](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2.html)
+**[▶ 今すぐブラウザで遊ぶ](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)**　｜　v0.4.2・PCブラウザ用
 
-ダウンロードしたHTMLファイルをブラウザで開くと、オフラインでも遊べます。
+オフラインで遊ぶ場合は、どちらか1つを保存してPCのブラウザで開いてください。
+
+- **[紹介付きHTML（約2.8 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2-Guide.html)**　操作やステージを確認してから「ゲームをプレイ」で始めます。
+- **[ゲーム単体のHTML（約1.5 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2.html)**　直接タイトル画面を開きます。
+
+[操作方法](#はじめて遊ぶとき)　｜　[更新内容](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/tag/v0.4.2)　｜　[リリース一覧](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
 
 [![ジャージガールシティのメインビジュアル](images/key-art.webp)](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)
 
@@ -45,9 +50,8 @@
 | ![ナナ](images/pitcher.png) | ![ダイチ](images/keeper.png) | ![ユイ](images/umbrella.png) |
 | 振りかぶったら、球の落ちる場所から離れよう。 | ガードを固めたら、攻撃に転じる瞬間を見よう。 | 傘を開いたら上下にかわし、通り過ぎた背中を追おう。 |
 
-## 配布情報
+## クレジット
 
-v0.4.2　[更新履歴](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
-
-Created by Mezon-R　© 2026 Mezon-R<br>
+Created by Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026 Mezon-R<br>
 [pixelcore](https://github.com/xikhar/pixelcore) © 2026 Shikhar（MIT License）／ 美咲フォント　門真 なむ
