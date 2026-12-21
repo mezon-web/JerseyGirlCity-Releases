@@ -11,11 +11,11 @@
 - **[紹介付きHTML（約2.8 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2-Guide.html)**　操作やステージを確認してから「ゲームをプレイ」で始めます。
 - **[ゲーム単体のHTML（約1.5 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2.html)**　直接タイトル画面を開きます。
 
-[操作方法](#はじめて遊ぶとき)　｜　[更新内容](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/tag/v0.4.2)　｜　[リリース一覧](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
+[起動方法](#起動方法)　｜　[更新内容](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/tag/v0.4.2)　｜　[リリース一覧](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
 
 [![ジャージガールシティのメインビジュアル](images/key-art.webp)](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)
 
-## はじめて遊ぶとき
+## 起動方法
 
 - **ブラウザで遊ぶ**　配信サービス raw.githack の確認画面が出たら、リンク先が本作の play.html であることを確認し、**「Open the page」** を押してください。タイトルの「ゲーム開始」で第1面が始まります。
 - **オフラインで遊ぶ**　どちらかのHTMLを1つ保存し、PCのブラウザで開きます。紹介付き版では、ステージやライバルの特徴を読んでから「ゲームをプレイ」で始められます。
