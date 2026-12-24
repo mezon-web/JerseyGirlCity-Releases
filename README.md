@@ -1,4 +1,4 @@
-# ジャージガールシティ
+# ジャージガールシティ　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=44K444Oj44O844K444Ks44O844Or44K344OG44Kj)</sup></sub>
 
 **PCブラウザで遊べるHTMLゲームです。インストール不要。**
 
@@ -11,7 +11,7 @@
 - **[紹介付きHTML（約2.8 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2-Guide.html)**　操作やステージを確認してから「ゲームをプレイ」で始めます。
 - **[ゲーム単体のHTML（約1.5 MB）](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/JerseyGirlCity-0.4.2.html)**　直接タイトル画面を開きます。
 
-[起動方法](#起動方法)　｜　[更新内容](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/tag/v0.4.2)　｜　[リリース一覧](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)
+<sup>[起動方法](#起動方法)　｜　[更新内容](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/tag/v0.4.2)　｜　[リリース一覧](https://github.com/mezon-web/JerseyGirlCity-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/JerseyGirlCity-Releases/releases/download/v0.4.2/SHA256SUMS.txt)</sup>
 
 [![ジャージガールシティのメインビジュアル](images/key-art.webp)](https://rawcdn.githack.com/mezon-web/JerseyGirlCity-Releases/v0.4.2/play.html)
 
